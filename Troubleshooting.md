@@ -5,14 +5,20 @@ Here are some general tips for effective troubleshooting:
 * Confirm piece-by-piece what already works, testing 1 thing at a time
 
 # Types of Arduino Errors
-It can help to categorize parts of your system to help understand where problems are coming from. 
+It can help to categorize parts of your system to help understand where problems are coming from. It helps to know roughly what is already working, so you can quickly solve the problem. These sections are roughly in order of what you should make sure is already working.
 
-## Software and Drivers
+1. If there is an issue with software or drivers, your computer may not be able to properly communicate with your Arduino. 
+2. If you don't have the necessary libraries or they aren't installed properly, your code will not upload or work properly.
+3. If there are errors in your code, you won't be able to upload or your code won't do what you want it to.
+4. If your board is faulty or your USB cord is broken, you might get upload errors or parts of your system won't work.
+5. If your circuit isn't wired correctly or your have broken/faulty components, things 
+
+## 1. Software and Drivers
 These issues are related to the Arduino installation and the necessary drivers. If there are issues with your installation, your computer may not recognize an Arduino when it's plugged in or you may not be able to upload sketches to the Arduino. 
 
 *Sometimes if you're using a non-UNO Arduino such as a Nano, you'll need to install drivers (you'll need admin privileges).
 
-## Libraries
+## 2. Libraries
 If libraries are not installed or improperly installed, you'll end up with various errors:
 
 https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/common-library-problems
@@ -21,11 +27,11 @@ More info here:
 
 https://github.com/Templeton-STEM/Arduino-Resources/wiki/Libraries
 
-## Coding
+## 3. Coding
 
-## Board and Connection
+## 4. Board and Connection
 
-## Circuitry and Components
+## 5. Circuitry and Components
 
 # Common Arduino Error Codes
 
