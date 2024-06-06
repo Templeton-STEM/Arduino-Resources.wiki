@@ -7,15 +7,8 @@ Here are some general tips for effective troubleshooting:
 It can help to categorize parts of your system:
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/79059f9f-f97a-41fb-aec2-7b1c4bf13d57)
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-c3ow{border-color:inherit;text-align:center;vertical-align:top}
-.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
-</style>
+# Common Arduino Error Codes
+
 <table class="tg"><thead>
   <tr>
     <th class="tg-c3ow"><span style="font-weight:700;font-style:normal;text-decoration:none;color:#FFF;background-color:transparent">The Situation/Error</span></th>
