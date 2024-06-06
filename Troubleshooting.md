@@ -7,10 +7,9 @@ Here are some general tips for effective troubleshooting:
 It can help to categorize parts of your system:
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/79059f9f-f97a-41fb-aec2-7b1c4bf13d57)
 
-
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f187e4c7-7fff-d749-a5df-9680b00a8ae4"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9e8f9d10-7fff-a6cb-3d85-aa570e4e4382"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:3pt;"><span style="font-size:26pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Common Arduino Errors</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:16pt;"><span style="font-size:15pt;font-family:Arial,sans-serif;color:#666666;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">And how to fix &lsquo;em real quick</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
 The Situation/Error | What’s likely wrong | What to do
 -- | -- | --
 The onboard green LED goes out any time you plug in my Arduino | You have created a short circuit and the Arduino shut down to avoid destruction. | Disconnect your circuit and check carefully for short circuits/wiring mistakes.
@@ -24,9 +23,11 @@ Code seems to upload fine but circuit not working. | Incomplete circuit–compon
 Code seems to upload fine but circuit not working. | A wire is damaged (this is very unusual but not impossible) | Check the resistance of each wire with a multimeter.
 Code seems to upload fine but servo/stepper motor/LCD not working. | Wires are connected in the wrong order | Double check the pin connections (5V to VCC, GND to GND etc.)
 
-</div></b><!--EndFragment-->
+</div><br /></b><!--EndFragment-->
 </body>
-</html>The Situation/Error
+</html>Common Arduino Errors
+And how to fix ‘em real quick
+The Situation/Error
 What’s likely wrong
 What to do
 The onboard green LED goes out any time you plug in my Arduino
@@ -65,3 +66,43 @@ Check the resistance of each wire with a multimeter.
 Code seems to upload fine but servo/stepper motor/LCD not working.
 Wires are connected in the wrong order
 Double check the pin connections (5V to VCC, GND to GND etc.)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
