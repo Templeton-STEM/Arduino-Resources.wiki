@@ -2,7 +2,7 @@ Technology will always have problems that need fixing. Troubleshooting is an ess
 
 Here are some general tips for effective troubleshooting:
 * Make a checklist of things that could possibly be going wrong
-* Confirm piece-by-piece what already works, testing 1 thing at a time
+* Confirm piece-by-piece what already works, testing 1 thing at a time to eliminate potential problems. 
 
 # Types of Arduino Errors
 It can help to categorize parts of your system to help understand where problems are coming from. It helps to know roughly what is already working, so you can quickly solve the problem. These sections are roughly in order of what you should make sure is already working.
@@ -28,6 +28,16 @@ More info here:
 https://github.com/Templeton-STEM/Arduino-Resources/wiki/Libraries
 
 ## 3. Coding
+
+If you have a syntax error, you will get an error code and your sketch won't compile. You can check the Arduino reference for info:
+
+https://www.arduino.cc/reference/en/
+
+If you don't have a syntax error and things still aren't working, you may have errors in your coding logic or structure. 
+
+#### Diagnosing Coding Issues
+
+A good way to test that your code is working as it should is to insert various Serial.println() statements at different parts of your code. This way to can test that your code is doing what you intend it to do. 
 
 ## 4. Board and Connection
 
