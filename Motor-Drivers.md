@@ -1,12 +1,21 @@
+# Types of Motors
+## DC Motors
+
+## Stepper Motors
+
+## Servo Motors
+
 # DC Motor Drivers
 General Notes: Be careful not to "hot plug" with your DC motor drivers. Basically, ensure that external power is NOT connected to your circuit while tinkering.
 
 ## L298N DC Motor Driver
-image
+![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/bfe8b8c7-aba4-4d9a-85ac-b2fb30af2794)
 
 Tutorial: https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/
 
-Ciruit Diagram: image
+Ciruit Diagram: 
+![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/146bea2d-5bd5-46d5-8292-8294b2e5c5f9)
+
 
 # Stepper Motor Drivers
 ## A4988 Stepper Motor Driver
