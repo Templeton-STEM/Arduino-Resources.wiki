@@ -6,7 +6,7 @@ For most of our purposes, if you want a motor to move continuously you'll probab
 ***
 
 # DC Motor Drivers
-General Notes: Be careful not to "hot plug" with your DC motor drivers. Basically, ensure that external power is NOT connected to your circuit while tinkering.
+General Notes: Be careful not to "hot plug" with your DC motor drivers. Basically, ensure that external power is NOT connected to your circuit while tinkering. Whenever you're using external power, you need to be extra careful as various internal components can easily be blown up during power surges. 
 
 ## L298N DC Motor Driver
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/bfe8b8c7-aba4-4d9a-85ac-b2fb30af2794)
