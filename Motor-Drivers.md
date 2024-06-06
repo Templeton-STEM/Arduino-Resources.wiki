@@ -1,5 +1,6 @@
 # Types of Motors
 https://learn.adafruit.com/adafruit-motor-selection-guide/types-of-motors
+
 For most of our purposes, if you want a motor to move continuously you'll probably be using some kind of DC motor. If you need positional control, you will use either a stepper motor or a servo motor.  
 
 ***
