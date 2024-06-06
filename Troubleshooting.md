@@ -4,8 +4,28 @@ Here are some general tips for effective troubleshooting:
 * Make a checklist of things that could possibly be going wrong
 * Confirm piece-by-piece what already works, testing 1 thing at a time
 
-It can help to categorize parts of your system:
-![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/79059f9f-f97a-41fb-aec2-7b1c4bf13d57)
+# Types of Arduino Errors
+It can help to categorize parts of your system to help understand where problems are coming from. 
+
+## Software and Drivers
+These issues are related to the Arduino installation and the necessary drivers. If there are issues with your installation, your computer may not recognize an Arduino when it's plugged in or you may not be able to upload sketches to the Arduino. 
+
+*Sometimes if you're using a non-UNO Arduino such as a Nano, you'll need to install drivers (you'll need admin privileges).
+
+## Libraries
+If libraries are not installed or improperly installed, you'll end up with various errors:
+
+https://learn.adafruit.com/adafruit-all-about-arduino-libraries-install-use/common-library-problems
+
+More info here: 
+
+https://github.com/Templeton-STEM/Arduino-Resources/wiki/Libraries
+
+## Coding
+
+## Board and Connection
+
+## Circuitry and Components
 
 # Common Arduino Error Codes
 
