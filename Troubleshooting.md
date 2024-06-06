@@ -11,7 +11,7 @@ It can help to categorize parts of your system to help understand where problems
 2. If you don't have the necessary libraries or they aren't installed properly, your code will not upload or work properly.
 3. If there are errors in your code, you won't be able to upload or your code won't do what you want it to.
 4. If your board is faulty or your USB cord is broken, you might get upload errors or parts of your system won't work.
-5. If your circuit isn't wired correctly or your have broken/faulty components, things 
+5. If your circuit isn't wired correctly or your have broken/faulty components, everything else could be working but your system won't work as it should. 
 
 ## 1. Software and Drivers
 These issues are related to the Arduino installation and the necessary drivers. If there are issues with your installation, your computer may not recognize an Arduino when it's plugged in or you may not be able to upload sketches to the Arduino. 
