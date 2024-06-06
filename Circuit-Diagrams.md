@@ -6,6 +6,9 @@ Probably the easiest option, but is missing a lot of functionality (missing comp
 
 https://www.tinkercad.com/
 
+![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/dfb71ec5-3980-4289-a1ef-e0783f0f9485)
+
+
 ## Wokwi
 Wokwi also lets you run Arduino simulations so you can test your code/wiring without a physical arduino!
 
