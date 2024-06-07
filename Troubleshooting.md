@@ -37,9 +37,11 @@ If you don't have a syntax error and things still aren't working, you may have e
 
 #### Diagnosing Coding Issues
 
-A good way to test that your code is working as it should is to insert various Serial.println() statements at different parts of your code. This way to can test that your code is doing what you intend it to do. 
+* A good way to test that your code is working as it should is to insert various Serial.println() statements at different parts of your code. This way to can test that your code is doing what you intend it to do. 
 
 ## 4. Board and Connection
+
+It's common to have a defective USB cord or Arduino board. You can easily test either by substituting it with a cord/board you know works. 
 
 ## 5. Circuitry and Components
 
