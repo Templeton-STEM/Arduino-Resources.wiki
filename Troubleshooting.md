@@ -113,5 +113,5 @@ You can use a service such as [Wokwi.ca](https://wokwi.com/) to simulate your co
 # Where to find troubleshooting info and advice
 
 * google.com
-* Coding help websites like https://stackoverflow.com/
+* Coding help websites like https://stackoverflow.com/. Commonly, someone else has already had the same problem as you and already asked the internet for help. 
 * Arduino Help Center: https://support.arduino.cc/hc/en-us
