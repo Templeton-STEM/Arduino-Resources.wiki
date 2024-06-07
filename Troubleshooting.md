@@ -43,6 +43,10 @@ A good way to test that your code is working as it should is to insert various S
 
 ## 5. Circuitry and Components
 
+If you're certain that everything else is working, you may have a faulty circuit or broken components. 
+
+You can use a service such as [Wokwi.ca](https://wokwi.com/) to simulate your code and circuit to know for sure if you have broken components. 
+
 # Common Arduino Error Codes
 
 <table class="tg"><thead>
