@@ -1,7 +1,7 @@
 Technology will always have problems that need fixing. Troubleshooting is an essential skill when working with any technology, especially when tinkering with Arduino. Good troubleshooters know how to quickly and efficiently diagnose problems and find solutions. 
 
-Here are some general tips for effective troubleshooting:
-* Make a checklist of things that could possibly be going wrong
+Characteristics of effective troubleshooters:
+* Knowing how to use search engine, what search terms to use, and efficiently scanning different troubleshooting resources.  
 * Confirm piece-by-piece what already works, testing 1 thing at a time to eliminate potential problems. 
 
 # Types of Arduino Errors
