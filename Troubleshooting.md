@@ -109,3 +109,9 @@ You can use a service such as [Wokwi.ca](https://wokwi.com/) to simulate your co
     <td class="tg-0pky"><span style="font-weight:400;font-style:normal;text-decoration:none;color:#000;background-color:transparent">Double check the pin connections (5V to VCC, GND to GND etc.)</span></td>
   </tr>
 </tbody></table>
+
+# Where to find troubleshooting info and advice
+
+* google.com
+* Coding help websites like https://stackoverflow.com/
+* Arduino Help Center: https://support.arduino.cc/hc/en-us
