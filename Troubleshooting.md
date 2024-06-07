@@ -3,6 +3,8 @@ Technology will always have problems that need fixing. Troubleshooting is an ess
 Characteristics of effective troubleshooters:
 * Knowing how to use search engine, what search terms to use, and efficiently scanning different troubleshooting resources.  
 * Testing one thing at a time, and confirming what parts they know work
+* An understanding of the different parts of their system: what each part does and how they fit together
+* Knowing different troubleshooting techniques and when to use them. e.g. using a multimeter to test voltages and resistances
 
 # Types of Arduino Errors
 It can help to categorize parts of your system to help understand where problems are coming from. It helps to know roughly what is already working, so you can quickly solve the problem. These sections are roughly in order of what you should make sure is already working.
