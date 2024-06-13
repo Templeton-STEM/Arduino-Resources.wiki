@@ -27,4 +27,8 @@ Key notes:
 
 it is really easy to fry these motor drivers, so make sure you are careful when connecting the power!
 
+Technical Specs:
+* Max output voltage: 35 V
+* Max current: 2 A
+
 ### Circuit Diagrams:
