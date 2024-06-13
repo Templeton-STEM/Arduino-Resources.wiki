@@ -1,7 +1,10 @@
 # Types of Motors
 https://learn.adafruit.com/adafruit-motor-selection-guide/types-of-motors
 
-For most of our purposes, if you want a motor to move continuously you'll probably be using some kind of DC motor. If you need positional control, you will use either a stepper motor or a servo motor.  
+For most of our purposes, if you want a motor to move continuously you'll probably be using some kind of DC motor. If you need positional control, you will use either a stepper motor or a servo motor. 
+
+Note: there are "standard hobby" servos and continuous servos, and they behave very differently. Generally, if you want positional control, use a standard hobby servo that has a limited range of motion (usually between 90 and 180 degrees). Continuous servos don't have a limited range, but don't have positional control. More info here:
+https://www.sparkfun.com/servos
 
 ***
 
@@ -15,7 +18,6 @@ Tutorial: https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutori
 
 Ciruit Diagram: 
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/146bea2d-5bd5-46d5-8292-8294b2e5c5f9)
-
 
 # Stepper Motor Drivers
 ## A4988 Stepper Motor Driver
