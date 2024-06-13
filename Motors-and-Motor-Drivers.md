@@ -26,7 +26,7 @@ Tutorial: https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tut
 ### Key notes:
 
 * **Power surge damage**: It is really easy to fry these motor drivers, so make sure you are careful and double-checked your circuit before connecting the power!
-* **Capacitor**: To prevent damaging voltage spikes from switch the stepper on and off, a capacitor is need across the power supply terminals. You'll need to use a capacitor with at least 47 μF. Be careful if you are using an electrolytic capacitor - they are polar, meaning the positive and negative connections matter. **If it's installed backwards it will explode**. 
+* **Capacitor**: To prevent damaging voltage spikes, a capacitor is needed across the power supply terminals. You'll need to use a capacitor with at least 47 μF. Be careful if you are using an electrolytic capacitor - they are polar, meaning the positive and negative connections matter. **If it's installed backwards it will explode**. 
 * **Current Limiting**: These drivers have a small potentiometer used to set a current limit, so you don't fry your stepper motors. This will need to be set before actually using the stepper motor. There is a guide on how to configure this in the tutorial above. 
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/e3d8cd32-90dc-43e9-8156-64671ff60f25)
 
