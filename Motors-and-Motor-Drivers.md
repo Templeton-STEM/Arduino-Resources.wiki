@@ -16,7 +16,7 @@ General Notes: Be careful not to "hot plug" with your DC motor drivers. Basicall
 
 Tutorial: https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/
 
-Ciruit Diagram: 
+### Ciruit Diagram: 
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/146bea2d-5bd5-46d5-8292-8294b2e5c5f9)
 
 # Stepper Motor Drivers
@@ -26,3 +26,5 @@ Tutorial: https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tut
 Key notes:
 
 it is really easy to fry these motor drivers, so make sure you are careful when connecting the power!
+
+### Circuit Diagrams:
