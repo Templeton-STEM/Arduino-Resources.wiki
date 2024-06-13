@@ -37,8 +37,10 @@ Tutorial: https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tut
 ### Circuit Diagrams:
 
 Current limiting circuit (method 1):
+
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/993666fe-6893-4557-8427-dc73b7c9e67b)
 
 Working circuit:
+
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/97401123-29ee-4b9c-8589-1b65f1ac946a)
 
