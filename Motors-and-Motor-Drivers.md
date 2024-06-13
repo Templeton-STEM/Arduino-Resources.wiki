@@ -23,11 +23,14 @@ Tutorial: https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutori
 ## A4988 Stepper Motor Driver
 Tutorial: https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tutorial/
 
-Key notes:
+### Key notes:
 
-it is really easy to fry these motor drivers, so make sure you are careful when connecting the power!
+* it is really easy to fry these motor drivers, so make sure you are careful when connecting the power!
+* These drivers have a small potentiometer used to set a current limit, so you don't fry your stepper motors. This will need to be set before actually using the stepper motor. There is a guide on how to configure this in the tutorial above. 
+![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/e3d8cd32-90dc-43e9-8156-64671ff60f25)
 
-Technical Specs:
+
+### Technical Specs:
 * Max output voltage: 35 V
 * Max current: 2 A
 
