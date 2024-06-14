@@ -1,1 +1,13 @@
 Welcome to the Arduino-Resources wiki!
+
+This is still a work-in-progress, but we'll be adding resources as we go.
+
+[Circuits](https://github.com/Templeton-STEM/Arduino-Resources/wiki/Circuits)
+
+[Libraries](https://github.com/Templeton-STEM/Arduino-Resources/wiki/Libraries)
+
+[Motors](https://github.com/Templeton-STEM/Arduino-Resources/wiki/Motors-and-Motor-Drivers)
+
+[Project Lessons](https://github.com/Templeton-STEM/Arduino-Resources/wiki/Project-Lessons)
+
+[Troubleshooting](https://github.com/Templeton-STEM/Arduino-Resources/wiki/Troubleshooting)
