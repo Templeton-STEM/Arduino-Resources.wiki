@@ -1,6 +1,6 @@
 # Circuit Components
 
-WIP
+https://www.instructables.com/Basic-Electronic-Components-for-Beginners/
 
 # Circuit Diagram Tools
 Here are some tools to create your own circuit diagrams. 
