@@ -1,3 +1,5 @@
+# Circuit Components
+
 # Circuit Diagram Tools
 Here are some tools to create your own circuit diagrams. 
 
