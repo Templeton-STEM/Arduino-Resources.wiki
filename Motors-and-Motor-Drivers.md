@@ -18,6 +18,7 @@ Tutorial: https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutori
 
 ### Ciruit Diagram: 
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/146bea2d-5bd5-46d5-8292-8294b2e5c5f9)
+*Note: the source voltage (where the 12V adapter is attached) will accept any voltage between 5 and 12V. 
 
 # Stepper Motor Drivers
 ## A4988 Stepper Motor Driver
