@@ -9,7 +9,7 @@ https://www.sparkfun.com/servos
 ***
 
 # DC Motor Drivers
-General Notes: Be careful not to "hot plug" with your DC motor drivers. Basically, ensure that external power is NOT connected to your circuit while tinkering. Whenever you're using external power, you need to be extra careful as various internal components can easily be destroyed during power surges. 
+General Notes: Be careful not to "hot plug" or "hot swap" with your DC motor drivers. Basically, ensure that external power is NOT connected to your circuit while tinkering. Whenever you're using external power, you need to be extra careful as various internal components can easily be destroyed during power surges. Arduinos and some other components may have short circuit protections, but they generally won't hold up to stronger voltages/higher powers. 
 
 ## L298N DC Motor Driver
 ![image](https://github.com/Templeton-STEM/Arduino-Resources/assets/170201299/bfe8b8c7-aba4-4d9a-85ac-b2fb30af2794)
